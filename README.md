@@ -14,3 +14,8 @@ To update your github pages website, use `npm run deploy`
 - pages I could add: photo gallery, recipie book, sailing log, blog
 - utterences.es for comments on select pages?
 - probably want to make each project its own page... not sure yet though. probably once i have enough projects it will be too much to load on one page
+- write a projects entry for Aisle
+- write a projects entry for spending-analyzer
+- write a projects entry for local network setup
+- write a projects entry for Autonomous Ventures
+- write a projects entry for remote sensor monitor
